@@ -56,7 +56,7 @@ latest-published-id = "0x875a2525f23ac554cea999cfcb79377aa82bd3bc09c401ee90a62e7
 published-version = "1"
 
 [env.local]
-chain-id = "9db54419"
-original-published-id = "0xea5bb0905446f08f5984a818c09c6cdc2a7e401f7601dfa230831cc652967138"
-latest-published-id = "0xea5bb0905446f08f5984a818c09c6cdc2a7e401f7601dfa230831cc652967138"
+chain-id = "365cf524"
+original-published-id = "0x08cefd3c26bfcc9663592976dff4605dd44ad759609636c12b874f2d9971473d"
+latest-published-id = "0x08cefd3c26bfcc9663592976dff4605dd44ad759609636c12b874f2d9971473d"
 published-version = "1"
