@@ -21,6 +21,7 @@ fun init(witness: USDC, ctx: &mut TxContext) {
     transfer::public_share_object(metadata);
 }
 
+
 public fun mint(
     treasury: &mut TreasuryCap<USDC>,
     amount: u64,
