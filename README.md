@@ -66,7 +66,7 @@ sui client publish --gas-budget 20000000
 
 ```bash
 # Navigate to typescript client directory
-cd typescript-client/
+cd ts-tests/
 
 # Install dependencies
 npm install
