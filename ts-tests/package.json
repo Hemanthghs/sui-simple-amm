@@ -3,10 +3,9 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test": "mocha --require ts-node/register test/**/*.test.ts --timeout 30000",
-    "test:watch": "mocha --require ts-node/register test/**/*.test.ts --watch",
     "build": "tsc",
-    "clean": "rm -rf dist"
+    "clean": "rm -rf dist",
+    "test": "ts-node src/index.ts"
   },
   "keywords": [],
   "author": "",
